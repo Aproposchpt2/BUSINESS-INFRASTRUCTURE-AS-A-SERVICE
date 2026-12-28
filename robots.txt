@@ -3,4 +3,26 @@ Allow: /
 Disallow: /api/
 Disallow: /.netlify/
 
+# Explicitly permit major search and answer-engine crawlers.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://biaas.stellaruc.com/sitemap.xml
